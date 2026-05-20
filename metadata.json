@@ -1,0 +1,6 @@
+{
+  "name": "SoutienSûr",
+  "description": "Une application complète de soutien et de lutte contre les violences basées sur le genre (VBG) et domestiques, avec SOS d'urgence, journal sécurisé et assistant IA.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
